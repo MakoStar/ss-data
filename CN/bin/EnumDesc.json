@@ -486,12 +486,11 @@
   },
   "98": {
     "EnumName": "PAT",
-    "Value": 1,
     "Key": "Enums_Effect_86"
   },
   "99": {
     "EnumName": "PAT",
-    "Value": 2,
+    "Value": 1,
     "Key": "Enums_Effect_87"
   }
 }
