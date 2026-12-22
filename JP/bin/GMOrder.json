@@ -156,48 +156,56 @@
     "ParamCount": 1
   },
   "43": {
-    "Order": "sdAddChess",
+    "Order": "sdAddItem",
     "ParamCount": 3
   },
   "44": {
+    "Order": "sdAddChess",
+    "ParamCount": 3
+  },
+  "45": {
     "Order": "sdAddCoin",
     "ParamCount": 1
   },
-  "45": {
+  "46": {
     "Order": "sdChangeHp",
     "ParamCount": 1
   },
-  "46": {
+  "47": {
     "Order": "sdChangeShopInfo",
     "ParamCount": 2
   },
-  "47": {
+  "48": {
     "Order": "sdDataSave"
   },
-  "48": {
+  "49": {
     "Order": "sdResetRewardLevel"
   },
-  "49": {
+  "50": {
     "Order": "sdSetGradeChallengeId",
     "ParamCount": 1
   },
-  "50": {
+  "51": {
     "Order": "sdSetRewardLevelAndExp",
     "ParamCount": 2
   },
-  "51": {
+  "52": {
     "Order": "sdSkipNode",
     "ParamCount": 1
   },
-  "52": {
-    "Order": "activityReturneeQuestComplete",
-    "ParamCount": 1
-  },
   "53": {
-    "Order": "activityReturneeSetQuestPoint",
+    "Order": "sdUnlockAllHandbook",
     "ParamCount": 1
   },
   "54": {
+    "Order": "activityReturneeQuestComplete",
+    "ParamCount": 1
+  },
+  "55": {
+    "Order": "activityReturneeSetQuestPoint",
+    "ParamCount": 1
+  },
+  "56": {
     "Order": "setActivityReturneeOpen",
     "ParamCount": 2
   }
