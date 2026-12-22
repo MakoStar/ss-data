@@ -922,6 +922,21 @@
       112
     ]
   },
+  "214025": {
+    "Id": 214025,
+    "VoFile": "outfit_4025",
+    "VoLoop1": 120.0,
+    "VoName1": "DiscIP.214025.1",
+    "VoBegin2": 1.5,
+    "VoLoop2": 48.0,
+    "VoName2": "DiscIP.214025.2",
+    "StoryName": "DiscIP.214025.3",
+    "StoryDesc": "DiscIP.214025.4",
+    "CharId": [
+      107,
+      132
+    ]
+  },
   "214026": {
     "Id": 214026,
     "VoFile": "outfit_4026",
@@ -1042,6 +1057,32 @@
     "CharId": [
       118,
       149
+    ]
+  },
+  "214034": {
+    "Id": 214034,
+    "VoFile": "outfit_4034",
+    "VoLoop1": 121.5,
+    "VoName1": "DiscIP.214034.1",
+    "VoLoop2": 12.0,
+    "VoName2": "DiscIP.214034.2",
+    "StoryName": "DiscIP.214034.3",
+    "StoryDesc": "DiscIP.214034.4",
+    "CharId": [
+      147
+    ]
+  },
+  "214035": {
+    "Id": 214035,
+    "VoFile": "outfit_4035",
+    "VoLoop1": 91.42900085449219,
+    "VoName1": "DiscIP.214035.1",
+    "VoLoop2": 15.23799991607666,
+    "VoName2": "DiscIP.214035.2",
+    "StoryName": "DiscIP.214035.3",
+    "StoryDesc": "DiscIP.214035.4",
+    "CharId": [
+      150
     ]
   },
   "214036": {
@@ -1417,12 +1458,56 @@
       112
     ]
   },
+  "214063": {
+    "Id": 214063,
+    "VoFile": "outfit_4063",
+    "VoBegin1": 12.522000312805176,
+    "VoLoop1": 94.95700073242188,
+    "VoName1": "DiscIP.214063.1",
+    "VoLoop2": 29.216999053955078,
+    "VoName2": "DiscIP.214063.2",
+    "StoryName": "DiscIP.214063.3",
+    "StoryDesc": "DiscIP.214063.4"
+  },
+  "214064": {
+    "Id": 214064,
+    "VoFile": "outfit_4064",
+    "VoBegin1": 15.0,
+    "VoLoop1": 131.14300537109375,
+    "VoName1": "DiscIP.214064.1",
+    "VoLoop2": 13.71399974822998,
+    "VoName2": "DiscIP.214064.2",
+    "StoryName": "DiscIP.214064.3",
+    "StoryDesc": "DiscIP.214064.4",
+    "CharId": [
+      114,
+      112,
+      111,
+      103
+    ]
+  },
+  "214065": {
+    "Id": 214065,
+    "VoFile": "outfit_4065",
+    "VoBegin1": 28.68400001525879,
+    "VoLoop1": 103.18699645996094,
+    "VoName1": "DiscIP.214065.1",
+    "VoLoop2": 14.883999824523926,
+    "VoName2": "DiscIP.214065.2",
+    "StoryName": "DiscIP.214065.3",
+    "StoryDesc": "DiscIP.214065.4",
+    "CharId": [
+      125,
+      130,
+      127
+    ]
+  },
   "214066": {
     "Id": 214066,
     "VoFile": "outfit_4066",
-    "VoLoop1": 236.36399841308594,
+    "VoLoop1": 234.5449981689453,
     "VoName1": "DiscIP.214066.1",
-    "VoLoop2": 236.36399841308594,
+    "VoLoop2": 234.5449981689453,
     "VoName2": "DiscIP.214066.2",
     "AvgId": "CG_disc4066",
     "StoryName": "DiscIP.214066.3",
@@ -1436,7 +1521,7 @@
     "VoFile": "outfit_4067",
     "VoLoop1": 197.5,
     "VoName1": "DiscIP.214067.1",
-    "VoLoop2": 14.333000183105469,
+    "VoLoop2": 13.333000183105469,
     "VoName2": "DiscIP.214067.2",
     "StoryName": "DiscIP.214067.3",
     "StoryDesc": "DiscIP.214067.4",
@@ -1474,9 +1559,10 @@
   "214070": {
     "Id": 214070,
     "VoFile": "outfit_4070",
-    "VoLoop1": 139.52999877929688,
+    "VoBegin1": 14.571000099182129,
+    "VoLoop1": 151.71400451660156,
     "VoName1": "DiscIP.214070.1",
-    "VoLoop2": 20.30699920654297,
+    "VoLoop2": 27.429000854492188,
     "VoName2": "DiscIP.214070.2",
     "AvgId": "CG_disc4070",
     "StoryName": "DiscIP.214070.3",
@@ -1488,9 +1574,9 @@
   "214071": {
     "Id": 214071,
     "VoFile": "outfit_4071",
-    "VoLoop1": 140.52999877929688,
+    "VoLoop1": 97.86399841308594,
     "VoName1": "DiscIP.214071.1",
-    "VoLoop2": 21.30699920654297,
+    "VoLoop2": 18.641000747680664,
     "VoName2": "DiscIP.214071.2",
     "StoryName": "DiscIP.214071.3",
     "StoryDesc": "DiscIP.214071.4",
@@ -1499,6 +1585,35 @@
       133,
       134,
       156
+    ]
+  },
+  "214072": {
+    "Id": 214072,
+    "VoFile": "outfit_4072",
+    "VoLoop1": 157.44000244140625,
+    "VoName1": "DiscIP.214072.1",
+    "VoLoop2": 15.359999656677246,
+    "VoName2": "DiscIP.214072.2",
+    "AvgId": "CG_disc4072",
+    "StoryName": "DiscIP.214072.3",
+    "StoryDesc": "DiscIP.214072.4",
+    "CharId": [
+      166
+    ]
+  },
+  "214073": {
+    "Id": 214073,
+    "VoFile": "outfit_4073",
+    "VoLoop1": 132.1739959716797,
+    "VoName1": "DiscIP.214073.1",
+    "VoLoop2": 27.826000213623047,
+    "VoName2": "DiscIP.214073.2",
+    "StoryName": "DiscIP.214073.3",
+    "StoryDesc": "DiscIP.214073.4",
+    "CharId": [
+      166,
+      133,
+      125
     ]
   }
 }
