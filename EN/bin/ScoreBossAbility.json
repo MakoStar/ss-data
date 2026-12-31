@@ -458,5 +458,40 @@
     "Param4": "EffectValue,NoLevel,631030020,EffectTypeParam1,HdPct",
     "Param5": "BuffValue,NoLevel,631030020,Time,10K",
     "Param6": "BuffValue,NoLevel,631030020,LaminatedNum,Fixed"
+  },
+  "100029": {
+    "Id": 100029,
+    "Name": "ScoreBossAbility.100029.1",
+    "Desc": "ScoreBossAbility.100029.2",
+    "IconSource": "Icon/MonsterSkill/Bossrush/Icon_Bossrush_Teshujizhi_027",
+    "ScriptID": [
+      "100029"
+    ],
+    "Param2": "EffectValue,NoLevel,631031041,EffectTypeParam1,HdPct",
+    "Param3": "BuffValue,NoLevel,631031010,Time,10K",
+    "Param4": "EffectValue,NoLevel,631031051,EffectTypeParam1,HdPct",
+    "Param5": "EffectValue,NoLevel,631031061,EffectTypeParam1,HdPct",
+    "Param6": "ScoreBossAbility,NoLevel,100029,Value1,Fixed",
+    "Param7": "ScoreBossAbility,NoLevel,100029,Value2,Fixed",
+    "Param8": "ScoreBossAbility,NoLevel,100029,Value3,Fixed",
+    "Value1": "1",
+    "Value2": "2",
+    "Value3": "3"
+  },
+  "100030": {
+    "Id": 100030,
+    "Name": "ScoreBossAbility.100030.1",
+    "Desc": "ScoreBossAbility.100030.2",
+    "IconSource": "Icon/MonsterSkill/Bossrush/Icon_Bossrush_Teshujizhi_028",
+    "ScriptID": [
+      "100030"
+    ],
+    "Param1": "ScoreBossAbility,NoLevel,100030,Value1,Fixed",
+    "Param2": "ScoreBossAbility,NoLevel,100030,Value2,Fixed",
+    "Param3": "EffectValue,NoLevel,631032010,EffectTypeParam1,HdPct",
+    "Param4": "BuffValue,NoLevel,631032010,Time,10K",
+    "Param5": "BuffValue,NoLevel,631032010,LaminatedNum,Fixed",
+    "Value1": "5",
+    "Value2": "25"
   }
 }

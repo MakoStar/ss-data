@@ -60894,6 +60894,42 @@
     "EffectTypeSecondSubtype": 1,
     "EffectTypeParam1": "0.5"
   },
+  "631031041": {
+    "Id": 631031041,
+    "Tag": "1",
+    "EffectRate": 100,
+    "EffectType": 12,
+    "EffectTypeFirstSubtype": 53,
+    "EffectTypeSecondSubtype": 1,
+    "EffectTypeParam1": "0.24"
+  },
+  "631031051": {
+    "Id": 631031051,
+    "Tag": "1",
+    "EffectRate": 100,
+    "EffectType": 12,
+    "EffectTypeFirstSubtype": 53,
+    "EffectTypeSecondSubtype": 1,
+    "EffectTypeParam1": "0.3"
+  },
+  "631031061": {
+    "Id": 631031061,
+    "Tag": "1",
+    "EffectRate": 100,
+    "EffectType": 12,
+    "EffectTypeFirstSubtype": 53,
+    "EffectTypeSecondSubtype": 1,
+    "EffectTypeParam1": "0.36"
+  },
+  "631032010": {
+    "Id": 631032010,
+    "Tag": "1",
+    "EffectRate": 100,
+    "EffectType": 12,
+    "EffectTypeFirstSubtype": 53,
+    "EffectTypeSecondSubtype": 1,
+    "EffectTypeParam1": "0.12"
+  },
   "100010101": {
     "Id": 100010101,
     "Tag": "1",
@@ -148577,7 +148613,7 @@
     "EffectType": 12,
     "EffectTypeFirstSubtype": 1,
     "EffectTypeSecondSubtype": 2,
-    "EffectTypeParam1": "0.1"
+    "EffectTypeParam1": "0.4"
   },
   "260111011": {
     "Id": 260111011,

@@ -618,6 +618,7 @@
   "UIText.BuildGenerator_NoteSelectTitle.1": "Select Musical Notes",
   "UIText.BuildGenerator_PotentialNeedRepairHint.1": "Some settings need to be adjusted",
   "UIText.BuildGenerator_PreviewNeedAdjust.1": "Cannot preview Record: Build requires adjustments",
+  "UIText.BuildGenerator_ResultTitle.1": "Record Obtained",
   "UIText.BuildGenerator_SubDiscTitle.1": "Support Discs",
   "UIText.BuildGenerator_UngetChar.1": "Not Obtained",
   "UIText.BuildGenerator_UngetDisc.1": "Not Obtained",
