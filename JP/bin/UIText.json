@@ -19263,6 +19263,10 @@
     "Id": "BuildGenerator_NoteCountTips3",
     "Text": "UIText.BuildGenerator_NoteCountTips3.1"
   },
+  "BuildGenerator_ResultTitle": {
+    "Id": "BuildGenerator_ResultTitle",
+    "Text": "UIText.BuildGenerator_ResultTitle.1"
+  },
   "StarTower_Build_Share": {
     "Id": "StarTower_Build_Share",
     "Text": "UIText.StarTower_Build_Share.1"
