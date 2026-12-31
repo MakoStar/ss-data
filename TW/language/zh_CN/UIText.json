@@ -618,6 +618,7 @@
   "UIText.BuildGenerator_NoteSelectTitle.1": "音符选择",
   "UIText.BuildGenerator_PotentialNeedRepairHint.1": "存在需要调整的设置",
   "UIText.BuildGenerator_PreviewNeedAdjust.1": "构建方案需要调整，纪录预览失败",
+  "UIText.BuildGenerator_ResultTitle.1": "获得纪录",
   "UIText.BuildGenerator_SubDiscTitle.1": "辅位秘纹",
   "UIText.BuildGenerator_UngetChar.1": "暂未获取",
   "UIText.BuildGenerator_UngetDisc.1": "暂未获取",

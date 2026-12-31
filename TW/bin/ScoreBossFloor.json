@@ -272,5 +272,22 @@
     "Theme": 110,
     "BGM": "roguelike_combatLamp_setState",
     "LeaveTriggerEvent": "amb_roguelike_all_stop"
+  },
+  "1001036": {
+    "Id": 1001036,
+    "SceneName": "Levels/Roguelike/Roguelike_3/Roguelike_3_Boss_003",
+    "ConfigPrefabName": "Roguelike_3_Boss_ChuShi_BossRush_4",
+    "Theme": 107,
+    "BGM": "roguelike_combatChuZi_setState",
+    "LeaveTriggerEvent": "amb_city_all_stop"
+  },
+  "1001037": {
+    "Id": 1001037,
+    "SceneName": "Levels/StoryActivity/StoryActivity_13/StoryActivity_13_Boss_A_01",
+    "ConfigPrefabName": "StoryActivity_13_Boss_BossRush_2",
+    "Theme": 461,
+    "BGM": "amb_900001_combatBoss_setState",
+    "LeaveTriggerEvent": "amb_900001_all_stop",
+    "LevelScript": "AIScript.LevelAndGroupController.Level.JiJuXieLevelController_Lv4"
   }
 }

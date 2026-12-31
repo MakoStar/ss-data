@@ -56,5 +56,9 @@
   "ScoreBossAbility.100027.1": "蚀罪铁壁",
   "ScoreBossAbility.100027.2": "主控角色具有护盾时，首领目标受到技能伤害强度提升<color=#ec6d21>&Param1&</color>。该效果在护盾消失后持续<color=#ec6d21>&Param2&</color>秒。",
   "ScoreBossAbility.100028.1": "灯芯熔裂",
-  "ScoreBossAbility.100028.2": "主控角色对首领目标造成伤害时，首领目标受到的技能伤害强度提升<color=#ec6d21>&Param1&</color>，持续<color=#ec6d21>&Param2&</color>秒，可叠加<color=#ec6d21>&Param3&</color>层。\n援护角色对首领目标造成伤害时，首领目标受到的普攻伤害强度提升<color=#ec6d21>&Param4&</color>，持续<color=#ec6d21>&Param5&</color>秒，可叠加<color=#ec6d21>&Param6&</color>层。"
+  "ScoreBossAbility.100028.2": "主控角色对首领目标造成伤害时，首领目标受到的技能伤害强度提升<color=#ec6d21>&Param1&</color>，持续<color=#ec6d21>&Param2&</color>秒，可叠加<color=#ec6d21>&Param3&</color>层。\n援护角色对首领目标造成伤害时，首领目标受到的普攻伤害强度提升<color=#ec6d21>&Param4&</color>，持续<color=#ec6d21>&Param5&</color>秒，可叠加<color=#ec6d21>&Param6&</color>层。",
+  "ScoreBossAbility.100029.1": "裂炉夹击",
+  "ScoreBossAbility.100029.2": "每名角色对首领目标造成绝招伤害时，对其附加<color=#ec6d21>&Param6&</color>层「破甲」，持续<color=#ec6d21>&Param3&</color>秒。每名角色最多提供<color=#ec6d21>&Param6&</color>层「破甲」，重复触发时刷新该角色提供的「破甲」持续时间。「破甲」<color=#ec6d21>&Param6&</color>/<color=#ec6d21>&Param7&</color>/<color=#ec6d21>&Param8&</color>层时，首领目标受到绝招伤害强度提升<color=#ec6d21>&Param2&</color>/<color=#ec6d21>&Param4&</color>/<color=#ec6d21>&Param5&</color>。",
+  "ScoreBossAbility.100030.1": "裂壳之创",
+  "ScoreBossAbility.100030.2": "主控角色在<color=#ec6d21>&Param1&</color>秒内对首领目标累计造成<color=#ec6d21>&Param2&</color>次伤害时，首领目标受到的技能伤害强度提高<color=#ec6d21>&Param3&</color>，持续<color=#ec6d21>&Param4&</color>秒，可叠加<color=#ec6d21>&Param5&</color>层，并重置已累计次数。"
 }
